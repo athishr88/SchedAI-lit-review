@@ -1,0 +1,16 @@
+﻿Dimension,Category,n,%
+Domain,AI applied to construction,32,91.4%
+,Construction scheduling,33,94.3%
+,Project documents or design models,12,34.3%
+Technique,Other machine learning,15,42.9%
+,"Conventional NLP, text mining, or semantic matching",13,37.1%
+,"Explicit rules, ontologies, or knowledge graphs",13,37.1%
+,Generative or GPT-family language models,11,31.4%
+,Computer vision,1,2.9%
+,No AI application demonstrated,3,8.6%
+Application,Activity sequencing and schedule generation,15,42.9%
+,"Schedule interpretation, information extraction, and linking",8,22.9%
+,Document requirement extraction and review,4,11.4%
+,Schedule logic and implicit-constraint assessment,4,11.4%
+,Duration and delay estimation,2,5.7%
+,Scheduling data augmentation and prompt evaluation,2,5.7%

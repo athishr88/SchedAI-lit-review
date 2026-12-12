@@ -1,0 +1,5 @@
+﻿Criterion,Evidence examined,D,N,U
+Q1,Evaluation sample or bounded test case documented,23,2,10
+Q2,Evaluation reference or comparator identified,25,5,5
+Q3,Quantitative evaluation result reported,21,8,6
+Q4,Multiple real project datasets represented,12,12,11

@@ -1,0 +1,17 @@
+﻿Field,Meaning
+NR,Not reported or cannot determine; do not guess.
+0,Stage not addressed
+1,Stage discussed or proposed
+2,"Stage implemented, not empirically evaluated"
+3,Stage implemented and empirically evaluated
+Identify,Find schedule-relevant requirements in documents
+Represent,Express requirements as structured temporal conditions
+Associate,Link requirements to activities or dependencies
+Verify,Check a schedule against the requirements
+RQ1,Requirement types and representation
+RQ2,Extraction and activity association
+RQ3,"Verification, traceability and validation"
+RQ4,Limitations and research gaps
+Constraint types,Prerequisites; sequencing; durations/waits; work windows; access; other. Separate multiple values with semicolons.
+Domain flags,Yes only when the domain is substantively addressed; otherwise No or NR.
+Usage,Use the same Paper ID on all sheets. Complete Extraction only for included papers. Keep IDs fixed; do not sort sheets independently if comparing rows manually.

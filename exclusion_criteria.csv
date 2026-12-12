@@ -1,0 +1,13 @@
+﻿Code,Reason for exclusion
+E1,"Construction AI unrelated to schedules, documents, requirements, or compliance."
+E2,No direct construction application relevant to the review.
+E3,No relevant AI or automated analysis method.
+E4,"Editorial, correction, news item, abstract-only record, thesis, dissertation, preprint-only record, or book chapter outside eligible conference proceedings."
+E5,Duplicate record for a study already retained.
+E6,Incidental mention of a review topic with no substantive contribution under I2.
+E7,"Design geometry or property checks without requirement interpretation, rule representation, semantic mapping, logical reasoning, or traceable compliance decisions."
+E8,"Generic resource optimization, time–cost trade-offs, delay prediction, or progress forecasting with no I2 schedule function."
+E9,"Document analysis, such as quantity or cost extraction, legal-risk prediction, claims analysis, or retrieval, without an I2 function or requirement-processing method."
+E10,"Literature reviews, bibliometric studies, and proposals lacking a specified computational method."
+E11,"Requirement extraction, interpretation, rule representation, mapping, or automated compliance checking with no direct or supporting scheduling function under I2."
+E12,Full-text report published in a language other than English.

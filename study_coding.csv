@@ -1,0 +1,36 @@
+﻿Study ID,Ref.,Year,Domain,Method,App.,Q1–Q4,Evaluation evidence
+P001,[47],2026,AB,G M,S,D D D N,"Bridge scheduling case, 20 activities and simulated preference data."
+P002,[37],2024,BC,—,S,N N N N,Conceptual BIM–ML blueprint without an implemented evaluation.
+P003,[22],2023,AB,M,S,D D D D,"Highway daily reports, 720 projects and a successor comparison."
+P004,[21],2022,AB,M T,S,D D D D,Historical highway schedules with a test split.
+P005,[35],2019,ABC,K,S,D N N N,Single residential BIM-to-P6 demonstration.
+P006,[18],2019,AB,M T,I,D D D D,Annotated activity names from three schedules and a test split.
+P007,[11],2022,AB,M T,Q,D D D D,Three projects with cross-validation of precedence classifications.
+P008,[25],2023,AB,G K,Q,D D D D,Manually labeled relationships from eight real projects.
+P011,[24],2026,AB,M,S,D D D D,Twenty-four project schedules and comparative sequencing tests.
+P012,[19],2020,AB,M T,I,D D D U,"Measured annotation time and agreement using 1,357 activity names."
+P013,[32],2026,AB,G K T,I,D D N U,Seven expert assessors provided qualitative feedback.
+P015,[36],2022,ABC,K,S,U N N N,Renovation engine demonstration; real-project tool evaluation was deferred.
+P016,[16],2026,ABC,K T,S,D D D N,Dependency comparison with an expert P6 schedule for one project.
+P019,[41],2026,ABC,K M,S,U D D U,Scenario comparison with conventional planning; project coverage unclear.
+P020*,[42],2026,AB,G K,S,U D D U,Engineering trials compared planning time with a manual baseline.
+P021,[31],2025,AC,G,E,U U U U,Contract review examples; benchmark and sample scale unclear.
+P023,[26],2022,AB,K M,Q,D U U D,Feasibility evaluation on 35 real project schedules.
+P027,[20],2021,AB,M T,I,D D U D,Clustering method comparison on 27 project schedules.
+P028*,[2],2022,ABC,K T,E,D D D N,Extraction scored against a reference from one design-build project.
+P029*,[30],2023,AC,K T,E,U D D U,Highway contract corpus; project and sample counts unclear in extraction.
+P032,[38],2025,BC,—,S,U N N N,Partial prototype; AI-based enrichment remained future work.
+P034,[28],2025,AB,G K,I,D D N N,One office project; relationships checked qualitatively against the original schedule.
+P035,[40],2024,AB,G V,I,U U U U,Few-shot schedule–object mapping examples; evaluation scale unclear.
+P037,[29],2026,AB,G,S,D D D N,Simulated ductwork trajectories with next-action testing.
+P040,[33],2026,AB,K M T,I,D D D D,Entity and relationship evaluation across nine airport projects.
+P042*,[34],2023,ABC,T,D,U U U U,Tender descriptions matched to historical performance factors.
+P043*,[3],2022,ABC,K T,E,U D D U,Open specifications compared with a manually prepared reference.
+P044,[27],2023,AB,G,S,D D N N,One scheduling example with participant evaluation.
+P046,[44],2023,AB,M,S,D D D N,One rockfill dam case; weather-sensitive sequencing comparisons.
+P051,[39],2019,ABC,M T,I,D D D D,Schedule parsing evaluation using ten real projects.
+P052,[45],2026,AB,M,D,D D D D,Delay events from projects governed by FIDIC contracts.
+P053,[17],2026,AB,G,X,U D D U,Numerical schedule-quality scores using a language model as judge.
+P056,[46],2024,AB,G,X,D D D U,"Five literature cases, comparing duration error across prompting setups."
+P057,[23],2020,AB,M,Q,D U U D,Scheduling rules mined from two construction projects.
+P058,[43],2026,B,—,S,N N N N,Analytical proofs and examples; no empirical validation.
